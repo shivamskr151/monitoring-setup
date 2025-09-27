@@ -1,0 +1,32 @@
+logLevel: info
+
+# Enable all protocols
+rtsp: true
+rtspAddress: ':8554'
+
+rtmp: true
+rtmpAddress: ':1935'
+
+hls: true
+hlsAddress: ':8888'
+hlsAllowOrigin: '*'
+hlsAlwaysRemux: true
+hlsVariant: fmp4
+
+webrtc: true
+webrtcAddress: ':8889'
+webrtcICEServers: []
+
+# API settings
+api: yes
+apiAddress: ':8887'
+
+# Metrics enabled for Prometheus
+metrics: yes
+metricsAddress: ':9998'
+metricsEncryption: no
+
+# Camera path with direct RTSP URL
+paths:
+  camera1:
+    source: rtsp://admin:Tatva%40321@183.82.113.87:554/Streaming/Channels/301
